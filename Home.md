@@ -1,4 +1,3 @@
-![166107945-a3899156-b675-4029-9ca8-b58ef72d5e30](https://user-images.githubusercontent.com/91705066/185255205-a8b9369c-0452-487c-b6e1-63739d9ecf70.png)
 
 ![LOGO2](https://user-images.githubusercontent.com/99925877/166107945-a3899156-b675-4029-9ca8-b58ef72d5e30.png)
 ***
