@@ -11,13 +11,13 @@
 
 ***
 
-* ### Agendar Consulta 
+Agendar Consulta 
 
 ![especificacao agendar consulta](https://user-images.githubusercontent.com/99925877/167268155-1c884625-7f82-46c4-a4ef-17c99dacad13.JPG)
 
 ***
 
-* ### Pagar Consulta 
+Pagar Consulta 
 
 ![Especificacao](https://media.discordapp.net/attachments/959221786942275617/972583829007134740/esc.png?width=714&height=671)
 
@@ -29,7 +29,7 @@ Visualizar Consultas Marcadas
 
 ***
 
-* ### Cadastrar Profissional 
+Cadastrar Profissional 
 
 ![casodeuso](https://user-images.githubusercontent.com/65249150/166117728-a0927ae0-ef17-4b91-80a7-9b717a57c4b2.PNG)
 
