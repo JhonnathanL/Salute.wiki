@@ -34,6 +34,13 @@ Cadastrar Profissional
 ![casodeuso](https://user-images.githubusercontent.com/65249150/166117728-a0927ae0-ef17-4b91-80a7-9b717a57c4b2.PNG)
 
 
+### Diagrama de Classes: 
+( Feito por Jhonnathan de Sousa Pessoa RA: 22.120.031-4)
+
+
+
+![Diagrama de classes drawio (2)](https://user-images.githubusercontent.com/91705066/190237566-d75ddea5-da29-48c8-b9f8-6df3d22758e7.png)
+
 
 
 
